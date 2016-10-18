@@ -2,4 +2,5 @@
 * Downloading
     - [[Rsync|rsync]]
     - [[SFTP|SFTP]]
-* Stuff
+    - [[Wget|Wget]]
+    - [[Zip files|Zip-files]]
