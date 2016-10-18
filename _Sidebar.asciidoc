@@ -1,4 +1,0 @@
-* Fruit
-    - Foo
-    - Bar
-* Apple
